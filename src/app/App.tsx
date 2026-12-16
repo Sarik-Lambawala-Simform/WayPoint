@@ -9,8 +9,8 @@ import { consumeLaunchFiles, getLaunchDir } from "@/lib/launchDir";
 import { IS_MAC } from "@/lib/platform";
 import { quoteShellArg } from "@/lib/shellQuote";
 import { usePresence } from "@/lib/usePresence";
-import { useZoom } from "@/lib/useZoom";
 import { isMarkdownPath } from "@/lib/utils";
+import { useZoom } from "@/lib/useZoom";
 import {
   type AgentLaunchRequest,
   AgentNotificationsBridge,
